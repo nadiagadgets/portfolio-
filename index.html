@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Web Developer & Digital Entrepreneur from Bangladesh</title>
+<meta name="description" content="Web developer and digital entrepreneur from Bangladesh. I build fast, responsive websites, e-commerce stores and video platforms with HTML, CSS, JavaScript, Cloudflare and Supabase.">
+<meta property="og:title" content="Web Developer & Digital Entrepreneur from Bangladesh">
+<meta property="og:description" content="Fast, responsive websites, e-commerce stores and video platforms.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#E9EFEA">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23073B2C'/%3E%3Cpath d='M12 9l12 7-12 7z' fill='%23E9EFEA'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400&family=Noto+Sans+Bengali:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to projects</a>
+<header class="top">
+  <a class="mark" href="#intro" aria-label="Back to top"><span class="mark-dot" aria-hidden="true"></span><span id="siteName">nadiagadgets</span></a>
+  <a class="top-link" href="https://github.com/nadiagadgets" target="_blank" rel="noopener">GitHub</a>
+</header>
+<main>
+  <section class="chapter hero" id="intro" data-chapter="Intro" aria-labelledby="h-intro">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1 id="h-intro" class="hero-title">
+          <span class="line"><span>I build fast websites</span></span>
+          <span class="line"><span>and the small businesses</span></span>
+          <span class="line"><span>that run on them.</span></span>
+        </h1>
+        <p class="lede">I'm a web developer and digital entrepreneur from Bangladesh. I make modern, responsive, easy-to-use websites and online platforms, from e-commerce to video sites, using HTML, CSS, JavaScript, GitHub, Cloudflare and Supabase.</p>
+        <div class="cta-row">
+          <a class="btn btn-solid" href="#work">See my work</a>
+          <a class="btn btn-line" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <div class="player" aria-label="Project queue">
+        <div class="screen">
+          <button class="play" id="playBtn" type="button" aria-label="Replay the intro"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></button>
+          <p class="now" id="nowPlaying">Now showing: Watchora</p>
+        </div>
+        <div class="scrub" id="scrub">
+          <div class="scrub-track"><div class="scrub-fill" id="scrubFill"></div><div class="scrub-head" id="scrubHead"></div></div>
+          <ol class="scrub-marks">
+            <li><button type="button" data-go="watchora" data-pos="12">Watchora</button></li>
+            <li><button type="button" data-go="streamora" data-pos="50">Streamora</button></li>
+            <li><button type="button" data-go="lumora" data-pos="88">Lumora</button></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="chapter" id="work" data-chapter="Work" aria-labelledby="h-work">
+    <div class="wrap">
+      <header class="sec-head">
+        <h2 id="h-work">Three video platforms, three different ways to build one</h2>
+        <p>Each one has a hidden admin page, no clutter for viewers, and runs on a free or low-cost stack. Open a card to see how it works.</p>
+      </header>
+      <div class="cards">
+        <article class="card" id="watchora" data-pattern="stripes">
+          <button class="card-head" type="button" aria-expanded="false" aria-controls="p-watchora">
+            <span class="thumb" aria-hidden="true"><span class="tri"></span></span><span class="card-title">Watchora</span>
+            <span class="card-sub">Minimal dark-blue video site on Cloudflare Pages and D1</span><span class="chev" aria-hidden="true"></span>
+          </button>
+          <div class="card-body" id="p-watchora"><div class="card-inner">
+            <p>Viewers only see thumbnails and a player. Admins sign in at a hidden <code>/admin</code> route to add or delete videos. Plays direct MP4, WebM and OGG links as well as embeddable video URLs.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Cloudflare Pages Functions</li><li>Cloudflare D1</li></ul>
+            <p class="note">The admin password is stored as a Cloudflare secret, never in the source code.</p>
+            <a class="card-link" href="https://github.com/nadiagadgets/Watchora" target="_blank" rel="noopener">View code on GitHub</a>
+          </div></div>
+        </article>
+        <article class="card" id="streamora" data-pattern="grid">
+          <button class="card-head" type="button" aria-expanded="false" aria-controls="p-streamora">
+            <span class="thumb" aria-hidden="true"><span class="tri"></span></span><span class="card-title">Streamora</span>
+            <span class="card-sub">Static video site built with Astro</span><span class="chev" aria-hidden="true"></span>
+          </button>
+          <div class="card-body" id="p-streamora"><div class="card-inner">
+            <p>A fast static site: the video list lives in one JSON file and the pages are generated at build time, so there is no server to run. An admin page at <code>/admin</code> manages the list.</p>
+            <ul class="tags"><li>Astro</li><li>JavaScript</li><li>Static hosting</li></ul>
+            <p class="note">Builds to plain files in <code>dist/</code>, ready for Cloudflare Pages.</p>
+            <a class="card-link" href="https://github.com/nadiagadgets/Streamora" target="_blank" rel="noopener">View code on GitHub</a>
+          </div></div>
+        </article>
+        <article class="card" id="lumora" data-pattern="dots">
+          <button class="card-head" type="button" aria-expanded="false" aria-controls="p-lumora">
+            <span class="thumb" aria-hidden="true"><span class="tri"></span></span><span class="card-title">Lumora</span>
+            <span class="card-sub">Bengali-first video site with a secret admin</span><span class="chev" aria-hidden="true"></span>
+          </button>
+          <div class="card-body" id="p-lumora"><div class="card-inner">
+            <p>Viewers just watch. The admin opens by clicking a hidden spot in the bottom corner seven times, then pastes a video link to publish it. The thumbnail is generated from the video itself, and there are no categories to manage. Text is set in Noto Sans Bengali.</p>
+            <ul class="tags"><li>React</li><li>TypeScript</li><li>Vite</li><li>Tailwind CSS</li><li>Supabase</li></ul>
+            <a class="card-link" href="https://github.com/nadiagadgets/lumora" target="_blank" rel="noopener">View code on GitHub</a>
+          </div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="chapter" id="skills" data-chapter="Skills" aria-labelledby="h-skills">
+    <div class="wrap">
+      <header class="sec-head"><h2 id="h-skills">What I work with</h2></header>
+      <div class="skills">
+        <div class="skill-group"><h3>Front end</h3><p>Hand-written, responsive pages that load quickly and work on cheap phones.</p><ul><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></div>
+        <div class="skill-group"><h3>Platform</h3><p>Code on GitHub, sites on Cloudflare, data and logins on Supabase.</p><ul><li>GitHub</li><li>Cloudflare Pages, Workers, D1</li><li>Supabase</li></ul></div>
+        <div class="skill-group"><h3>What I build</h3><p>Complete products, not only pages: the public site and the admin behind it.</p><ul><li>E-commerce stores</li><li>Video platforms</li><li>Admin dashboards</li></ul></div>
+      </div>
+    </div>
+  </section>
+  <section class="chapter" id="path" data-chapter="Path" aria-labelledby="h-path">
+    <div class="wrap path-grid">
+      <div>
+        <header class="sec-head"><h2 id="h-path">Experience</h2></header>
+        <ol class="timeline">
+          <li><h3>Independent web developer</h3><p>Designing and building websites end to end: layout, code, hosting and the admin tools clients use afterwards.</p></li>
+          <li><h3>Digital entrepreneur</h3><p>Turning web projects into online businesses, with e-commerce and content platforms as the focus.</p></li>
+          <li><h3>Always learning</h3><p>Picking up new web technologies and applying them to the next project.</p></li>
+        </ol>
+      </div>
+      <div>
+        <header class="sec-head"><h2>Achievements</h2></header>
+        <ul class="wins">
+          <li><strong>3 video platforms shipped</strong> on three different stacks.</li>
+          <li><strong>Hidden admin routes</strong> that keep the public site clean for viewers.</li>
+          <li><strong>Secrets kept out of code</strong>, with passwords stored in Cloudflare.</li>
+          <li><strong>Push to deploy</strong>: every GitHub push updates the live site.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section class="chapter contact" id="contact" data-chapter="Contact" aria-labelledby="h-contact">
+    <div class="wrap">
+      <h2 id="h-contact" class="contact-title">Have a site or a shop in mind? Let's build it.</h2>
+      <p class="contact-lede">Tell me what you want to launch and who it is for. I'll reply with a plan, a timeline and a price.</p>
+      <ul class="contact-links" id="contactLinks"><li><a href="https://github.com/nadiagadgets" target="_blank" rel="noopener">GitHub: nadiagadgets</a></li></ul>
+      <p class="foot">Based in Bangladesh. &copy; <span id="year"></span></p>
+    </div>
+  </section>
+</main>
+<nav class="bar" id="bar" aria-label="Page chapters">
+  <span class="rec" aria-hidden="true"></span><ol class="chapters" id="chapters"></ol>
+  <div class="bar-progress" aria-hidden="true"><div id="barFill"></div></div>
+</nav>
+<script src="script.js"></script>
+</body>
+</html>
